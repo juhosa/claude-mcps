@@ -1,0 +1,10 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Generated config
+claude-desktop-config.json
+
+# OS
+.DS_Store
