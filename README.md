@@ -7,6 +7,7 @@ A collection of small [MCP](https://modelcontextprotocol.io/) tool servers for C
 | Server | Tool | Description |
 |--------|------|-------------|
 | `youtube-playlist` | `get_playlist_titles` | Extract video titles from a YouTube playlist as markdown |
+| `youtube-captions` | `get_captions` | Download closed captions/subtitles for a YouTube video |
 
 ## Setup
 
